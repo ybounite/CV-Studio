@@ -1,0 +1,49 @@
+{
+  "personalInfo": {
+    "name": "Alex Example",
+    "title": "Junior Data Analyst",
+    "location": "City, Country",
+    "phone": "+1 202 555 0142",
+    "email": "alex@example.com",
+    "linkedin": "https://www.linkedin.com/in/your-username",
+    "github": "https://github.com/your-username"
+  },
+  "professionalSummary": "Data analyst who uses SQL and Python to explore public datasets and explain trends through charts.",
+  "projects": [
+    {
+      "name": "Bike Share Dashboard",
+      "technologies": "Python | SQL",
+      "date": "2025",
+      "description": [
+        "Cleaned trip records and grouped rides by station and hour.",
+        "Built a dashboard showing the busiest routes during rush hour."
+      ],
+      "github": "https://github.com/your-username/bike-share"
+    },
+    {
+      "name": "Library Survey",
+      "technologies": "Excel",
+      "date": "2024",
+      "description": ["Summarized survey responses to help the library plan weekend events."]
+    }
+  ],
+  "education": [
+    {
+      "school": "Example University",
+      "degree": "BSc in Statistics",
+      "date": "2022 - 2025",
+      "description": "Studied probability, data visualization and survey design."
+    }
+  ],
+  "activities": [
+    {
+      "title": "Data Club Volunteer",
+      "description": "Led introductory spreadsheet workshops."
+    }
+  ],
+  "skills": {
+    "Analysis": "Python, SQL, Excel",
+    "Visualization": "Tableau, Matplotlib"
+  },
+  "languages": ["English", "Spanish"]
+}
