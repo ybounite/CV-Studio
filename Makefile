@@ -14,7 +14,7 @@ down:
 pdf:
 	docker compose run --rm typst compile \
 		--font-path assets/fonts \
-		main.typ output/CV.pdf
+		main.typ output/My_Resume.pdf
 
 watch:
 	docker compose up --build

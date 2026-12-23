@@ -23,7 +23,8 @@ CV-Studio/
 ├── assets/
 │   └── fonts/
 ├── data/
-│   └── cv.json
+│   ├── cv.json          # Fictional example
+│   └── default.json     # Private working copy
 ├── docs/
 │   └── architecture.webp
 ├── templates/
@@ -48,9 +49,10 @@ CV-Studio/
 
 ### Build and generate
 
-From the project root:
+From the project root, copy the fictional example to the private file that Typst reads. The `-n` flag keeps an existing CV intact.
 
 ```bash
+cp -n data/cv.json data/default.json
 make build
 make pdf
 ```
@@ -78,23 +80,19 @@ The Typst watcher regenerates the PDF when source files change. Use `Ctrl+C` to 
 
 ## Edit your CV
 
-Update `data/cv.json` to change your content. The template reads the data dynamically, so you do not need to modify the layout when updating a project or skill.
+Edit **`data/default.json`** and run `make pdf` again. Git ignores this file and the generated PDF. Keep [data/cv.json](data/cv.json) fictional because it is public.
 
-Example project entry:
+| Field | What to enter |
+| --- | --- |
+| `personalInfo` | Name, job title, location, phone, email and profile URLs |
+| `professionalSummary` | A short paragraph about your experience |
+| `projects` | One object per project. Each string in `description` becomes a bullet. |
+| `education` | School, degree, dates and a short description |
+| `activities` | A title and description for each activity |
+| `skills` | Category names paired with comma-separated skills |
+| `languages` | A list of languages, optionally including proficiency |
 
-```json
-{
-  "name": "HTTP Web Server",
-  "technologies": "C++ | HTTP | Linux",
-  "date": "2 months (intensive)",
-  "description": [
-    "Implemented a multi-client HTTP server."
-  ],
-  "github": "https://github.com/username/repository"
-}
-```
-
-The project GitHub property is optional. The intended template behavior is to display a clickable link at the end of the last description bullet only when a non-empty URL is provided.
+The example shows projects with and without a repository. A project’s optional `github` URL appears at the end of its last bullet. Omit the field or use `null` or `""` to hide it.
 
 ## Customize the design
 
@@ -115,7 +113,7 @@ These values are examples; adjust the actual template variables to suit your lay
 **Invalid JSON:** Validate the data file before compiling:
 
 ```bash
-python3 -m json.tool data/cv.json > /dev/null
+python3 -m json.tool data/default.json > /dev/null
 ```
 
 **Missing GitHub property:** Use `project.at("github", default: none)` instead of accessing the property directly.

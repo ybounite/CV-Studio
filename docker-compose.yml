@@ -16,4 +16,4 @@ services:
       - --font-path
       - assets/fonts
       - main.typ
-      - output/CV.pdf
+      - output/My_Resume.pdf
