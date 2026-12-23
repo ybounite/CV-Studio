@@ -1,4 +1,5 @@
 .PHONY: all build up down pdf watch logs clean fonts version
+PDF_NAME ?= CV
 
 all: up
 
@@ -14,7 +15,7 @@ down:
 pdf:
 	docker compose run --rm typst compile \
 		--font-path assets/fonts \
-		main.typ output/My_Resume.pdf
+		main.typ output/$(PDF_NAME).pdf
 
 watch:
 	docker compose up --build

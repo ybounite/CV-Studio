@@ -59,6 +59,18 @@ make pdf
 
 Open `output/CV.pdf` to view the result.
 
+### Choose a PDF filename
+
+Pass `PDF_NAME` without the `.pdf` extension. Use underscores for spaces.
+
+```bash
+make pdf PDF_NAME=My_Resume
+```
+
+This creates `output/My_Resume.pdf`. Running `make pdf` without an override and using watch mode both write to `output/CV.pdf`.
+
+Git ignores only the default PDF. Check `git status` before committing to keep custom PDFs private.
+
 ### Watch mode
 
 ```bash
@@ -80,7 +92,7 @@ The Typst watcher regenerates the PDF when source files change. Use `Ctrl+C` to 
 
 ## Edit your CV
 
-Edit **`data/default.json`** and run `make pdf` again. Git ignores this file and the generated PDF. Keep [data/cv.json](data/cv.json) fictional because it is public.
+Edit **`data/default.json`** and run `make pdf` again. Git ignores this file and `output/CV.pdf`. Keep [data/cv.json](data/cv.json) fictional because it is public.
 
 | Field | What to enter |
 | --- | --- |
