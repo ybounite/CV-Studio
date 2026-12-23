@@ -10,7 +10,7 @@ The architecture separates content, presentation and PDF generation:
 
 | Component | Responsibility |
 | --- | --- |
-| `data/cv.json` | Stores personal information, summary, projects, education, activities, skills and languages. |
+| `data/default.json ` | Stores personal information, summary, projects, education, activities, skills and languages. |
 | `main.typ` | Loads the JSON data and calls the selected template. |
 | `templates/professional.typ` | Defines typography, colors, margins, spacing and section layouts. |
 | Docker + Typst | Compiles the content and template using the configured fonts. |
@@ -51,7 +51,6 @@ CV-Studio/
 From the project root, copy the fictional example to the private file that Typst reads. The `-n` flag keeps an existing CV intact.
 
 ```bash
-cp -n data/cv.json data/default.json
 make build
 make pdf
 ```
