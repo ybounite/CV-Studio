@@ -3,7 +3,7 @@
 
 #let filename = sys.inputs.at(
   "cv",
-  default: "data/cv.json"
+  default: "data/default.json"
 )
 
 #let cv = json(filename)
