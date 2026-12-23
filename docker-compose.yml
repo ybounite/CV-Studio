@@ -1,0 +1,19 @@
+services:
+  typst:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: cv-typst
+
+    working_dir: /workspace
+
+    volumes:
+      - .:/workspace
+
+    command:
+      - watch
+      - --font-path
+      - assets/fonts
+      - main.typ
+      - output/CV.pdf
