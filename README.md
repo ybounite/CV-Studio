@@ -23,8 +23,7 @@ CV-Studio/
 ├── assets/
 │   └── fonts/
 ├── data/
-│   ├── cv.json          # Fictional example
-│   └── default.json     # Private working copy
+│   └── default.json     # Fictional example
 ├── docs/
 │   └── architecture.webp
 ├── templates/
